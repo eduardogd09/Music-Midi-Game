@@ -1,8 +1,8 @@
-# Music MIDI Game
+# Music-Midi-Game
 
-Plataforma experimental de treino musical com TypeScript, Vite, Web MIDI API e Web Audio API.
+Plataforma web de treinamento musical com suporte a MIDI. Reconhece notas, acordes, inversoes, escalas, tonalidades e funcoes harmonicas em tempo real. Inclui exercicios de formacao e troca de acordes, treino de escalas, analise de desempenho e reproducao de som no navegador.
 
-O projeto esta sendo construido em etapas para manter a engine musical independente da interface e dos dispositivos.
+O projeto esta sendo construido em etapas para manter a engine musical independente da interface, dos dispositivos MIDI e do audio.
 
 ## Estado atual
 
